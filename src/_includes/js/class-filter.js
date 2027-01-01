@@ -16,8 +16,10 @@
 
       filterEl.querySelectorAll("button").forEach(function (b) {
         b.classList.remove("selected");
+        b.setAttribute("aria-pressed", "false");
       });
       btn.classList.add("selected");
+      btn.setAttribute("aria-pressed", "true");
 
       var day = btn.dataset.day;
       document.querySelectorAll("#class-list [data-day]").forEach(function (row) {

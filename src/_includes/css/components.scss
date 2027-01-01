@@ -23,7 +23,8 @@
   nav ul {
     list-style: none;
     display: flex;
-    gap: 1.75rem;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.75rem;
     margin: 0;
     padding: 0;
   }
@@ -269,6 +270,7 @@
 }
 
 .grade-row__bar-fill {
+  display: block; // it is a <span>; inline boxes ignore width and height
   height: 100%;
   border-radius: 999px;
 }
@@ -318,6 +320,10 @@
   align-items: center;
   padding: 1rem 0;
   border-bottom: 1px solid $color-border;
+
+  @media (max-width: 30rem) {
+    grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  }
 }
 
 .class-row__day {
@@ -343,7 +349,7 @@
 }
 
 .contact-details {
-  padding: 2rem 0 4rem;
+  padding-block: 2rem 4rem;
 
   dt {
     font-family: $font-display;
