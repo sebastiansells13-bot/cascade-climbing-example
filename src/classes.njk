@@ -1,6 +1,7 @@
 ---
 layout: layouts/page.njk
 title: Classes
+description: "Weekly climbing classes by day, from Intro to Bouldering and Lead Climbing Cert to Youth Team Practice and Family Climb."
 permalink: /classes/
 ---
 <section class="section">
@@ -10,13 +11,13 @@ permalink: /classes/
       <p>Filter by day — everything's included with a Standard or Family membership.</p>
     </div>
 
-    <div class="day-filter" id="day-filter">
-      <button type="button" data-day="all" class="selected">All</button>
-      <button type="button" data-day="Mon">Mon</button>
-      <button type="button" data-day="Tue">Tue</button>
-      <button type="button" data-day="Wed">Wed</button>
-      <button type="button" data-day="Thu">Thu</button>
-      <button type="button" data-day="Sat">Sat</button>
+    <div class="day-filter" id="day-filter" role="group" aria-label="Filter by day">
+      <button type="button" data-day="all" class="selected" aria-pressed="true">All</button>
+      <button type="button" data-day="Mon" aria-pressed="false">Mon</button>
+      <button type="button" data-day="Tue" aria-pressed="false">Tue</button>
+      <button type="button" data-day="Wed" aria-pressed="false">Wed</button>
+      <button type="button" data-day="Thu" aria-pressed="false">Thu</button>
+      <button type="button" data-day="Sat" aria-pressed="false">Sat</button>
     </div>
 
     <ul class="class-list" id="class-list">
