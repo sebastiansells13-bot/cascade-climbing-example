@@ -11,7 +11,7 @@ condensed uppercase display type (`Anton`), a subtle topographic-contour hero
 background, angled clip-path buttons — nothing like any of the other four sites in
 this batch.
 
-## Two features, not one
+## Three features, not one
 
 - **Membership pricing toggle** (`src/membership.njk` + `src/_includes/js/membership-toggle.js`)
   — a monthly/annual switch that swaps displayed prices instantly. Both prices are
